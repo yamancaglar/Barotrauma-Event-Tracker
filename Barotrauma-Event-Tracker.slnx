@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="Barotrauma-Event-Tracker-CLI/Barotrauma-Event-Tracker-CLI.csproj" />
+  <Project Path="Core/Core.csproj" />
+  <Project Path="Questlines/Questlines.csproj" />
 </Solution>
